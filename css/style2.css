@@ -1,0 +1,103 @@
+  body{ background: linear-gradient(to right,rgb(12, 139, 182),white); 
+            color: black;
+            display: flex;
+            flex-direction: column;
+            
+            width: 1200px;
+            height: 1000px;
+           }
+           
+
+        
+        .character{
+            background: linear-gradient(to right,rgb(12, 139, 182),white);
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr ;
+            grid-template-areas:"c1 c2 c3 c4" 
+                                "c1 c2 c3 c4 "
+                                "c5 c6 c7 c8" ;
+            
+            margin-left: 150px;
+            margin-right: 150px;
+            width: 100%;
+            height: 600px;
+            font-family: arial;
+            font-size: medium;
+            font-weight: bold;
+           
+                       
+            
+            
+            
+            gap: 50px;
+            border: none;
+            
+
+           
+            
+           
+           
+        
+
+        }
+.c1{ grid-area:c1; height: 200px;
+width: 200px;}
+.c2{grid-area: c2;width: 200px;
+height:200px}
+.c3{grid-area: c3;
+      height: 200px; width: 200px;}
+.c4{grid-area: c4;height: 200px;
+width: 200px;}      
+
+.bill{height: 200px;
+width: 200px;}
+.mark{height: 200px;
+width: 200px;}
+.tim{height: 200px;
+width: 200px;}
+.sam{height: 200px;
+width: 200px;}
+
+
+
+.team{ background-color:white;
+    color: rgb(6, 45, 223);
+    font-size: large;
+    font-weight: bold;
+    width: 125px;
+    height: 50px;
+    border: none;
+    border-radius: 25px;}
+.team:hover{ background: linear-gradient(to right,rgb(12, 139, 182),white);
+    text-decoration:none;
+
+      
+    
+}
+
+
+
+
+.header{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    margin-left: 150px;
+    margin-right: 150px;
+   
+    
+    
+}
+.logo{
+    width: 150px;
+    height: 120px;
+    border: none;
+    border-radius: 50%;}
+
+    .link:hover{
+        color:white;
+        background: linear-gradient(to right,rgb(12, 139, 182),white);
+    }
+ 
